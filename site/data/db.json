@@ -13933,7 +13933,7 @@
    "team": "KCA",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "66",
    "ts_mu": null,
    "role": "pitcher",
    "career": {}
@@ -14146,7 +14146,7 @@
    "team": "KCA",
    "pos": "CF",
    "grp": "OF",
-   "num": "",
+   "num": "6",
    "ts_mu": null,
    "role": "batter",
    "career": {}
@@ -14227,7 +14227,7 @@
    "team": "KCA",
    "pos": "P",
    "grp": "P",
-   "num": "50",
+   "num": "53",
    "ts_mu": 28.38537490996848,
    "role": "pitcher",
    "pit": {
@@ -14263,7 +14263,7 @@
    "team": "KCA",
    "pos": "P",
    "grp": "P",
-   "num": "26",
+   "num": "46",
    "ts_mu": 28.931732860850715,
    "role": "pitcher",
    "pit": {
@@ -14403,7 +14403,7 @@
    "team": "KCA",
    "pos": "SS",
    "grp": "IF",
-   "num": "",
+   "num": "21",
    "ts_mu": null,
    "role": "batter",
    "bat": {
@@ -14470,7 +14470,7 @@
    "team": "KCA",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "47",
    "ts_mu": 28.742351602991295,
    "role": "pitcher",
    "pit": {
@@ -14563,7 +14563,7 @@
    "team": "KCA",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "27",
    "ts_mu": null,
    "role": "pitcher",
    "career": {}
@@ -14764,7 +14764,7 @@
    "team": "KCA",
    "pos": "CF",
    "grp": "OF",
-   "num": "",
+   "num": "11",
    "ts_mu": 26.63461239910607,
    "role": "batter",
    "bat": {
@@ -27213,7 +27213,7 @@
    "team": "WAS",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "99",
    "ts_mu": 28.3861,
    "role": "pitcher",
    "career": {
@@ -27945,7 +27945,7 @@
    "team": "NYN",
    "pos": "P",
    "grp": "P",
-   "num": "84",
+   "num": "99",
    "ts_mu": null,
    "role": "pitcher",
    "pit": {
@@ -30501,7 +30501,7 @@
    "team": "CHN",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "17",
    "ts_mu": null,
    "role": "pitcher",
    "career": {}
@@ -31212,7 +31212,7 @@
    "team": "CHN",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "45",
    "ts_mu": 29.609763036664745,
    "role": "pitcher",
    "pit": {
@@ -33004,7 +33004,7 @@
    "team": "SLN",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "99",
    "ts_mu": null,
    "role": "pitcher",
    "pit": {
@@ -33333,7 +33333,7 @@
    "team": "SLN",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "58",
    "ts_mu": null,
    "role": "pitcher",
    "career": {}
@@ -33344,7 +33344,7 @@
    "team": "SLN",
    "pos": "SS",
    "grp": "IF",
-   "num": "",
+   "num": "29",
    "ts_mu": null,
    "role": "batter",
    "career": {}
@@ -33855,7 +33855,7 @@
    "team": "SLN",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "28",
    "ts_mu": 29.477572336354058,
    "role": "pitcher",
    "bat": {
@@ -34047,7 +34047,7 @@
    "team": "SLN",
    "pos": "P",
    "grp": "P",
-   "num": "38",
+   "num": "54",
    "ts_mu": null,
    "role": "pitcher",
    "career": {}
@@ -34384,7 +34384,7 @@
    "team": "CIN",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "63",
    "ts_mu": 30.22644136647822,
    "role": "pitcher",
    "pit": {
@@ -34592,7 +34592,7 @@
    "team": "CIN",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "65",
    "ts_mu": 29.51079319314606,
    "role": "pitcher",
    "pit": {
@@ -34628,7 +34628,7 @@
    "team": "CIN",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "48",
    "ts_mu": 28.6278,
    "role": "pitcher",
    "career": {
@@ -34788,7 +34788,7 @@
    "team": "CIN",
    "pos": "P",
    "grp": "P",
-   "num": "",
+   "num": "49",
    "ts_mu": 29.191013784638113,
    "role": "pitcher",
    "bat": {
