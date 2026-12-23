@@ -7,7 +7,7 @@
 "home": "TBL",
 "away": "STL",
 "t": "2026-12-23T00:00:00Z",
-"state": "FUT"
+"state": "LIVE"
 },
 {
 "id": 2026020591,
@@ -17,7 +17,7 @@
 "home": "NYI",
 "away": "BOS",
 "t": "2026-12-23T00:00:00Z",
-"state": "FUT"
+"state": "LIVE"
 },
 {
 "id": 2026020592,
@@ -27,7 +27,7 @@
 "home": "NYR",
 "away": "NJD",
 "t": "2026-12-23T00:00:00Z",
-"state": "FUT"
+"state": "LIVE"
 },
 {
 "id": 2026020593,
@@ -37,7 +37,7 @@
 "home": "PIT",
 "away": "BUF",
 "t": "2026-12-23T00:00:00Z",
-"state": "FUT"
+"state": "LIVE"
 },
 {
 "id": 2026020594,
@@ -47,7 +47,7 @@
 "home": "CBJ",
 "away": "MTL",
 "t": "2026-12-23T00:00:00Z",
-"state": "FUT"
+"state": "LIVE"
 },
 {
 "id": 2026020595,
@@ -57,7 +57,7 @@
 "home": "DET",
 "away": "TOR",
 "t": "2026-12-23T00:00:00Z",
-"state": "FUT"
+"state": "LIVE"
 },
 {
 "id": 2026020596,
