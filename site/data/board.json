@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "model": "fip-pitcher-elo",
  "version": "1.0",
  "current_through": "2026-09-27",
@@ -7866,5 +7866,5 @@
    "active": false
   }
  ],
- "value_updated": "2027-01-01T07:15:51.806919+00:00"
+ "value_updated": "2027-01-01T12:30:44.743789+00:00"
 }
